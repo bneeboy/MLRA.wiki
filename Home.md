@@ -1,3 +1,5 @@
+![](https://i.imgur.com/cOswc11.jpg) 
+# Mauna Lani Resort Association
 ## Client Staging Area
 **CLIENT**<br>
 Client name: Sheri Rapoza<br>
